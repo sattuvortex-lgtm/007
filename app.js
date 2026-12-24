@@ -1,6 +1,6 @@
 // Configure Supabase using SETUP.md. Never place a service_role/secret key in this file.
-const SUPABASE_URL="PASTE_SUPABASE_PROJECT_URL";
-const SUPABASE_KEY="PASTE_SUPABASE_ANON_OR_PUBLISHABLE_KEY";
+const SUPABASE_URL="https://ejrbjryhjllexmhmrqiw.supabase.co";
+const SUPABASE_KEY="sb_publishable_5F7VOK9jCKcaaHcLZipMjg_7IqG9E4_";
 const OWNER_EMAIL="sattuvortex@gmail.com";
 const WA_NUMBER="919236909710";
 let db=null,user=null,selectedProduct=null;
