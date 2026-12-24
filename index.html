@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3e7a4"><title>Capture Studio Mau | Custom Photo Frames & Posters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="header">
+  <a class="logo" href="#"><span class="logo-icon">CS</span><span>CAPTURE STUDIO<small>MAU · FRAMES THAT TELL STORIES</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="#custom">Custom frames</a><a href="#how">How to order</a></nav>
+  <a class="header-wa" href="https://wa.me/919236909710?text=Hello%20Capture%20Studio%20Mau" target="_blank">WhatsApp us ↗</a>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-text">
+  <div class="eyebrow"><span></span> YOUR WALL. YOUR STORY. YOUR STYLE.</div>
+  <h1>Give your memories<br><i>a beautiful place.</i></h1>
+  <p>Custom photo frames, wedding keepsakes, magazine-style frames and aesthetic posters — thoughtfully made at Capture Studio Mau.</p>
+  <div class="hero-buttons"><a class="btn-dark" href="#shop">Explore frames <b>↗</b></a><a class="under-link" href="#custom">Make it personal</a></div>
+  <div class="hero-points"><span>✳ CUSTOMISED</span><span>✳ MADE WITH CARE</span><span>✳ ORDER ON WHATSAPP</span></div>
+ </div>
+ <div class="hero-showcase">
+   <div class="back-shape"></div>
+   <div class="hero-frame hero-frame-main"><div class="mock-photo wedding-photo"><span>THE<br>BEST DAY</span></div><div class="frame-caption">OUR FOREVER · 2026</div></div>
+   <div class="hero-frame hero-frame-small"><div class="mock-photo memory-photo"><span>little<br>moments</span></div></div>
+   <div class="mini-tag tag-top">MADE FOR YOU</div><div class="mini-tag tag-bottom">✿ PERSONAL TOUCH</div>
+   <div class="flower flower-sun">🌻</div><div class="flower flower-rose">🌹</div><div class="flower flower-tulip">🌷</div>
+ </div>
+ <div class="hero-bottom">SCROLL TO DISCOVER <span>↓</span></div>
+</section>
+<div class="ticker"><div>PHOTO FRAMES ✳ WEDDING FRAMES ✳ MAGAZINE FRAMES ✳ CUSTOM POSTERS ✳ WALL ART ✳ PHOTO FRAMES ✳ WEDDING FRAMES ✳ MAGAZINE FRAMES ✳ CUSTOM POSTERS ✳ WALL ART ✳</div></div>
+
+<section class="category-section" id="shop">
+ <div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Find your <i>frame.</i></h2><p>Choose a style, discover your favourite and order directly on WhatsApp.</p></div><span class="head-flower">✿</span></div>
+ <div class="category-tabs" id="categoryTabs">
+  <button class="tab active" data-category="all">All products</button><button class="tab" data-category="photo">Photo frames</button><button class="tab" data-category="wedding">Wedding</button><button class="tab" data-category="magazine">Magazine</button><button class="tab" data-category="anime">Anime</button><button class="tab" data-category="poster">Wall posters</button><button class="tab" data-category="custom">Customised</button>
+ </div>
+ <div class="product-grid" id="productGrid"></div><div class="empty" id="empty">No products in this category yet.</div>
+</section>
+
+<section class="custom-section" id="custom">
+ <div class="custom-image"><div class="custom-frame"><div class="custom-art"><span>YOUR<br>PHOTO<br>HERE</span></div></div><div class="round-note">YOUR IDEA<br>OUR FRAME</div></div>
+ <div class="custom-copy"><div class="eyebrow">MADE JUST FOR YOU</div><h2>Your photo.<br><i>Your own masterpiece.</i></h2><p>Turn your favourite picture into a thoughtful gift or a beautiful piece of wall decor. Share your idea and photo with us on WhatsApp.</p><a class="btn-dark" href="https://wa.me/919236909710?text=Hello%20Capture%20Studio%20Mau%2C%20I%20want%20a%20customised%20photo%20frame." target="_blank">Create a custom frame ↗</a></div>
+</section>
+
+<section class="steps" id="how"><div class="eyebrow">SIMPLE & PERSONAL</div><h2>How to <i>order.</i></h2><div class="step-grid"><article><b>01</b><h3>Choose your design</h3><p>Browse frames and posters in the collection.</p></article><article><b>02</b><h3>Send your order</h3><p>Tap Order on WhatsApp and share your details.</p></article><article><b>03</b><h3>We confirm with you</h3><p>We’ll discuss customisation, delivery and payment on WhatsApp.</p></article></div></section>
+<section class="bottom-cta"><div><div class="eyebrow">LET'S FRAME YOUR STORY</div><h2>Something lovely<br><i>starts with a photo.</i></h2></div><a class="btn-light" href="https://wa.me/919236909710?text=Hello%20Capture%20Studio%20Mau" target="_blank">Chat with us ↗</a></section>
+</main>
+<footer><span>© <span id="year"></span> CAPTURE STUDIO MAU</span><span>Custom frames · Posters · Made with care</span><button id="ownerOpen">Owner login</button></footer>
+
+<div class="modal" id="orderModal"><div class="modal-card"><button class="x" id="orderClose">×</button><div class="eyebrow">PLACE YOUR ENQUIRY</div><h2>Order this <i>piece.</i></h2><div id="orderProduct" class="order-product"></div><label>Your name<input id="buyerName" placeholder="Enter your name"></label><label>Phone number<input id="buyerPhone" placeholder="Your contact number"></label><label>Delivery address<textarea id="buyerAddress" placeholder="Enter delivery address"></textarea></label><label>Quantity<input id="buyerQty" type="number" min="1" value="1"></label><button class="btn-dark full" id="sendOrder">Continue to WhatsApp ↗</button><p class="hint">Your details will be added to a WhatsApp message for you to review and send.</p></div></div>
+
+<div class="modal" id="loginModal"><div class="modal-card"><button class="x" id="loginClose">×</button><div class="eyebrow">PRIVATE OWNER ACCESS</div><h2>Studio <i>login.</i></h2><p class="hint">Only the authorised owner account can manage the catalogue.</p><label>Owner email<input id="ownerEmail" type="email" placeholder="Owner email"></label><label>Password<input id="ownerPassword" type="password" placeholder="Password"></label><button class="btn-dark full" id="loginBtn">Sign in</button><p id="loginMsg" class="hint"></p></div></div>
+
+<section class="admin" id="admin"><div class="admin-top"><div><div class="eyebrow">PRIVATE DASHBOARD</div><h2>Manage your <i>products.</i></h2></div><button class="pill" id="logout">Log out</button></div><div class="admin-card"><h3>Add a frame or poster</h3><div class="admin-grid"><label>Product title<input id="newName" placeholder="e.g. Personalised couple frame"></label><label>Price (₹)<input id="newPrice" type="number" min="0" placeholder="200"></label><label>Category<select id="newCategory"><option value="photo">Photo frames</option><option value="wedding">Wedding</option><option value="magazine">Magazine</option><option value="anime">Anime</option><option value="poster">Wall posters</option><option value="custom">Customised</option></select></label><label>Product photo<input id="newImage" type="file" accept="image/*"></label><label class="wide">Description<input id="newDesc" placeholder="Size, finish, material, customisation..."></label></div><button class="btn-dark" id="addProduct">Upload product</button><p id="adminMsg" class="hint"></p><div class="admin-list" id="adminList"></div></div></section>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script>
+</body></html>
